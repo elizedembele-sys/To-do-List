@@ -1,0 +1,8 @@
+[
+    {
+        "nom": "Achat de parcelle",
+        "montant": 50000.0,
+        "date": "03/03/2026",
+        "executee": false
+    }
+]
